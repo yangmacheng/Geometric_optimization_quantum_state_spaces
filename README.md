@@ -1,16 +1,15 @@
-# Code for "Geometric Optimization over Quantum State Spaces: Tight Uncertainty Relations and Resource Certification"
+# Geometric Optimization over Quantum State Spaces: Tight Uncertainty Relations and Resource Certification
 
+[![DOI](https://img.shields.io/badge/DOI-10.1103%2F86gq--fyry-blue)](https://doi.org/10.1103/86gq-fyry)
 [![arXiv](https://img.shields.io/badge/arXiv-2602.00595-b31b1b.svg)](https://arxiv.org/abs/2602.00595)
-[![Language](https://img.shields.io/badge/Language-PYTHON-orange.svg)]()
+[![Language](https://img.shields.io/badge/Language-PYTHON-orange.svg)](https://www.python.org/)
 
-**Authors:** Ma-Cheng Yang and Cong-Feng Qiao
+This repository contains the code accompanying the following article.
 
-This repository contains the source code associated with the research article:
-> **Geometric Optimization over Quantum State Spaces: Tight Uncertainty Relations and Resource Certification**  
-> Ma-Cheng Yang and Cong-Feng Qiao  
-> *arXiv preprint arXiv:2602.00595 [quant-ph]* (2026).  
-> [View on arXiv](https://arxiv.org/abs/2602.00595)
-
+**Ma-Cheng Yang and Cong-Feng Qiao**  
+[Geometric Optimization over Quantum State Spaces: Tight Uncertainty Relations and Resource Certification](https://doi.org/10.1103/86gq-fyry)  
+*Physical Review Letters* **137**, 160201 (2026)  
+[Published article](https://doi.org/10.1103/86gq-fyry) · [arXiv:2602.00595](https://arxiv.org/abs/2602.00595)
 
 ## 📋 Requirements
 
@@ -35,5 +34,19 @@ The codebase is developed in **Python** and requires packages: numpy, scipy, mat
  - **[`W_heatmap_beta_eta`](https://github.com/yangmacheng/Geometric_optimization_quantum_state_spaces/blob/master/W_heatmap_beta_eta.py)**
    - Heatmap for certifiable athermality resource under the restricted measurements.
 
+## Citation
 
+If you use this code in your research, please cite the published article.
 
+```bibtex
+@article{Yang2026Geometric,
+  author  = {Yang, Ma-Cheng and Qiao, Cong-Feng},
+  title   = {{Geometric Optimization over Quantum State Spaces: Tight Uncertainty Relations and Resource Certification}},
+  journal = {Physical Review Letters},
+  volume  = {137},
+  pages   = {160201},
+  year    = {2026},
+  doi     = {10.1103/86gq-fyry},
+  url     = {https://doi.org/10.1103/86gq-fyry}
+}
+```
